@@ -1,0 +1,28 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: brown;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+img {
+    border-radius: 20%;
+    display: block;
+    margin: 10px auto;
+}
+
+h1,h2 {
+    color: aliceblue;
+    text-align: center;
+}
+
+table {
+    margin:   auto;
+}
+
+ol {
+    align-content: center;
+    width: 100px;
+    display: inline-block;
+}
