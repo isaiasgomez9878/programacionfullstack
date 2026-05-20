@@ -1,0 +1,33 @@
+body {
+    background-color: aqua;
+    margin: 0px;
+
+}
+
+.container{
+    display:flex;
+    flex-direction: row-reverse;
+height: 100vh;
+width: 100%;
+
+
+    }
+    .item {
+  display: inline-block;
+  padding: 10px 20px;
+  background: lightcoral;
+  
+    }
+
+    .contmain  {
+      
+        width: 90%;
+background-color: aqua;
+
+    }  
+
+    .contaside  {
+background-color: blueviolet;
+        width: 10%;
+        
+    }  

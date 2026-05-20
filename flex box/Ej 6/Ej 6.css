@@ -1,0 +1,44 @@
+body {
+    background-color: aqua;
+
+}
+
+.container{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:flex-end;
+    height: 100vh;
+    }
+    .item1 {
+  display: inline-block;
+  padding: 10px 20px;
+  background: blue;
+  height:60px;
+
+
+    }
+
+    .item2 {
+      display: inline-block;
+      padding: 10px 20px;
+      background: green;
+      height:150px;
+
+    }
+
+    .item3 {
+      display: inline-block;
+      padding: 10px 20px;
+      background: yellow;
+      height:100px;
+
+    }
+
+    .item4 {
+      display: inline-block;
+      padding: 10px 20px;
+      background: red;
+      height:200px;
+
+    }

@@ -1,0 +1,49 @@
+.container {
+    display: grid;
+    height: 100vh;
+    width: 100%;
+    grid-template-columns: 2fr 2fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+  
+    grid-template-areas:
+      "hero hero sidebar"
+      "hero hero sidebar"
+      "content content aside";
+      background-color: darkslategray;
+  
+    gap: 10px;
+  }
+  
+  .hero {
+    background-color: red;
+    grid-area: hero;
+    border-radius: 12px;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .sidebar {
+    grid-area: sidebar;
+    background-color: lightblue;
+    border-radius: 12px;
+    font-size: 20px;
+  }
+  
+  .content {
+    grid-area: content;
+    background-color: lightgreen;
+    border-radius: 12px;
+    font-size: 20px;
+  }
+  
+  .aside {
+    grid-area: aside;
+    background-color: yellow;
+    border-radius: 12px;
+    font-size: 20px;
+  }
+
+  body {
+    margin: 0;
+  }

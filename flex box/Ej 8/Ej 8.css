@@ -1,0 +1,112 @@
+body {
+    background-color: rgb(143, 50, 50);
+
+}
+
+.container{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:center;
+height: 100vh;
+
+
+    }
+    .carta {
+        display:flex;
+    flex-direction: column;
+    justify-content:space-around;
+height: 100vh; width: 33%;
+  background-color:transparent ;
+  border-radius: 8px;
+  background-image: linear-gradient(90deg, #d4d4d4 50% , transparent 50%) ,/* Inferior (Horizontal) */
+ linear-gradient(90deg, #d4d4d4 50% , transparent 50%) ,/* Superior (Horizontal) */
+linear-gradient(0deg, #d4d4d4 50% , transparent 50%) ,/* Derecho (Vertical) */
+linear-gradient(0deg, #d4d4d4 50% , transparent 50%) ,/* Izquierdo (Vertical) */;
+background-position: top, /*Superior:*/bottom/*Inferior*/left/*Izquierdo*/right/*Derecho*/;
+background-repeat: ;
+repeat-x,
+repeat-x,
+repeat-y,
+repeat-y;
+
+
+background-size: 8px 1.5px/*Inferior*/,
+8px 1.5px/*Derecho*/,
+8px 1.5px/*izquierdo*/,
+8px 1.5px/*Superior*/,
+
+
+    }
+
+
+
+    .imagen{
+border-radius: 50%;
+object-fit: cover;
+align-items: center;
+justify-content: center;
+    }
+
+
+    .nombre{
+
+        display: flex;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-style: italic; 
+font-size: 4vh;
+justify-content: space-around;
+
+height: 5vh;
+    }
+
+
+    .subtitulo{
+
+display: flex;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+justify-content: space-around;
+
+    }
+
+    .info {
+
+display: flex;
+    
+    }
+
+
+    .btncont{
+
+display: flex;
+
+gap: 12px;
+justify-content: center;
+padding: 10px;
+background-color: darkblue;
+
+    }
+
+
+    .btn1 {
+
+        display: flex;
+            padding: 10px 25px;
+border-radius: 8px;
+font-family: sans-serif;
+font-size: 16px;
+cursor: pointer;
+transition: 0,3s;
+flex: 1;
+max-width: 150px;
+            }
+
+            .btn2 {
+
+                display: flex;
+        
+                
+
+
+
+                    }
